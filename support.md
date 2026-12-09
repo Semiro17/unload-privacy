@@ -37,7 +37,7 @@ Settings → Delete account. Everything is wiped from our servers right away. Th
 A day counts when you Drop, in your own time zone. With UNLOAD Pro, up to 2 missed days a month are covered by Streak Freeze automatically. Email us if something looks wrong.
 
 **What is UNLOAD Pro?**
-An optional subscription: Streak Freeze (2 a month), your full Drop history and your stats. $29.99 a year with a 7-day free trial, or $4.99 a month. Everything else in UNLOAD stays free.
+An optional subscription: Streak Freeze (2 a month), your full Drop history and your stats. $29.99 a year with a 7-day free trial, or $6.99 a month. Everything else in UNLOAD stays free.
 
 **How do I cancel UNLOAD Pro?**
 iPhone Settings → your name → Subscriptions → UNLOAD, or UNLOAD Settings → Manage subscription. Cancel at least 24 hours before your trial or period ends to avoid the next charge. Pro stays on until the end of the period you paid for. Deleting your account does not cancel it.

@@ -38,7 +38,7 @@ You own what you write. By posting, you let us show it to other UNLOAD users and
 
 UNLOAD Pro is optional. Dropping, replying, Respect, your streak, the nightly reminder, report and block, and the 988 crisis screen are free forever.
 
-- **Plans:** UNLOAD Pro Yearly is $29.99 USD a year. UNLOAD Pro Monthly is $4.99 USD a month. The App Store shows the price in your currency before you buy.
+- **Plans:** UNLOAD Pro Yearly is $29.99 USD a year. UNLOAD Pro Monthly is $6.99 USD a month. The App Store shows the price in your currency before you buy.
 - **Free trial:** the yearly plan may include a 7-day free trial for new subscribers. Unless you cancel at least 24 hours before the trial ends, it becomes a paid yearly subscription and you are charged then. If you buy a subscription during a trial, the rest of the trial ends.
 - **Payment:** charged to your Apple ID when you confirm the purchase, or when the free trial ends.
 - **Auto-renewal:** subscriptions renew automatically for the same period and price unless auto-renew is turned off at least 24 hours before the current period ends. Your Apple ID is charged for the renewal within 24 hours before the period ends.
