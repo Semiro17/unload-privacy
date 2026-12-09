@@ -34,7 +34,19 @@ Settings (the gear, top right) → Nightly nudge: pick 7 to 11 pm or Off. Or iOS
 Settings → Delete account. Everything is wiped from our servers right away. This can't be undone.
 
 **I lost my streak.**
-A day counts when you Drop, in your own time zone. Email us if something looks wrong.
+A day counts when you Drop, in your own time zone. With UNLOAD Pro, up to 2 missed days a month are covered by Streak Freeze automatically. Email us if something looks wrong.
+
+**What is UNLOAD Pro?**
+An optional subscription: Streak Freeze (2 a month), your full Drop history and your stats. $29.99 a year with a 7-day free trial, or $6.99 a month. Everything else in UNLOAD stays free.
+
+**How do I cancel UNLOAD Pro?**
+iPhone Settings → your name → Subscriptions → UNLOAD, or UNLOAD Settings → Manage subscription. Cancel at least 24 hours before your trial or period ends to avoid the next charge. Pro stays on until the end of the period you paid for. Deleting your account does not cancel it.
+
+**I paid but Pro isn't on, or I got a new phone.**
+UNLOAD Settings → Restore Purchases, signed in with the same Apple ID you bought it with. Still stuck? Email us.
+
+**Can I get a refund?**
+Apple handles all payments and refunds. Request one at reportaproblem.apple.com.
 
 ## Report a safety issue
 
